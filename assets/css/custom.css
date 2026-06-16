@@ -1,0 +1,159 @@
+/* Custom Premium Styles for Water Bill Management System - نظام مياه غيل الضياء */
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap');
+
+:root {
+    --primary: #0284c7;
+    --primary-dark: #0c4a6e;
+    --success: #10b981;
+    --danger: #ef4444;
+    --warning: #f59e0b;
+    --background: #f8fafc;
+    --card-bg: #ffffff;
+    --font-cairo: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    font-family: var(--font-cairo);
+    background-color: var(--background);
+    direction: rtl;
+    text-align: right;
+    scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar for premium visual feel */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 9999px;
+    border: 2px solid #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Glassmorphism Styles */
+.backdrop-blur-xl {
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+}
+
+/* Premium Card Hover Effects */
+.hover-card-trigger {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.hover-card-trigger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px -8px rgba(2, 132, 199, 0.15);
+    border-color: rgba(2, 132, 199, 0.2);
+}
+
+/* Premium Input Styles */
+input, select, textarea {
+    transition: all 0.2s ease-in-out;
+}
+input:focus, select:focus, textarea:focus {
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15) !important;
+}
+
+/* Tabular Visual Cleanups */
+table th {
+    letter-spacing: 0.025em;
+    text-transform: uppercase;
+}
+table tr {
+    transition: background-color 0.15s ease-in-out;
+}
+
+/* Micro-animations */
+@keyframes pulse-slow {
+    0%, 100% { opacity: 1; }
+    50% { opacity: .7; }
+}
+.animate-pulse-slow {
+    animation: pulse-slow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* A4 Printing Layout Optimizations */
+@media print {
+    body {
+        background-color: white !important;
+        color: black !important;
+        font-family: var(--font-cairo) !important;
+        font-size: 11px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    .no-print {
+        display: none !important;
+    }
+    
+    .print-area {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+    }
+    
+    tr {
+        page-break-inside: avoid !important;
+    }
+    
+    /* Ensure elements retain their colors during print */
+    .bg-slate-50 {
+        background-color: #f8fafc !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+    
+    .bg-slate-100 {
+        background-color: #f1f5f9 !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    .bg-water-50\/30 {
+        background-color: rgba(240, 249, 255, 0.3) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    .bg-slate-900 {
+        background-color: #0f172a !important;
+        color: white !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    .text-rose-600 {
+        color: #e11d48 !important;
+    }
+
+    .text-rose-800 {
+        color: #9f1239 !important;
+    }
+
+    .text-emerald-600 {
+        color: #059669 !important;
+    }
+
+    .text-emerald-700 {
+        color: #047857 !important;
+    }
+
+    .text-water-900 {
+        color: #0c4a6e !important;
+    }
+}
